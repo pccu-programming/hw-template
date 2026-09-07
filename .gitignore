@@ -1,0 +1,13 @@
+# 編譯產物
+build/
+*.o
+*.exe
+*.out
+!tests/cases/*.out
+a.out
+
+# 編輯器
+.vscode/
+.idea/
+*.swp
+.DS_Store

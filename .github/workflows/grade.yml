@@ -1,0 +1,15 @@
+name: 自動批改
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  grade:
+    uses: yungder/course-workflows/.github/workflows/cpp-grade.yml@main
+    with:
+      std: "c++17"
+      src-glob: "src/*.cpp"
+      cases-dir: "tests/cases"
+      timeout-sec: "5"
