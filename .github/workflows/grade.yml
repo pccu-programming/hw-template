@@ -10,6 +10,6 @@ jobs:
     uses: yungder/course-workflows/.github/workflows/cpp-grade.yml@main
     with:
       std: "c++17"
-      src-glob: "src/*.cpp"
-      cases-dir: "tests/cases"
+      src-dir: "src"
+      tests-dir: "tests"
       timeout-sec: "5"
