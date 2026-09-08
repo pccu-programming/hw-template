@@ -2,9 +2,11 @@
 build/
 *.o
 *.exe
-*.out
-!tests/cases/*.out
 a.out
+
+# *.out 預設忽略（避免誤收編譯產物），但測資的預期輸出檔要放行
+*.out
+!tests/**/*.out
 
 # 編輯器
 .vscode/
