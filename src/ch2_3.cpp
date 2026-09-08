@@ -1,12 +1,11 @@
-// ch2_3：判斷奇偶
+// ch2_3：<題目標題>
 // 學號：
 // 姓名：
 
 #include <iostream>
 
 int main() {
-    int n;
-    std::cin >> n;
-    std::cout << (n % 2 == 0 ? "even" : "odd") << '\n';
+    // TODO: 在這裡完成本題
+
     return 0;
 }

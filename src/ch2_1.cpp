@@ -1,12 +1,11 @@
-// ch2_1：兩數相加
+// ch2_1：<題目標題>
 // 學號：
 // 姓名：
 
 #include <iostream>
 
 int main() {
-    int a, b;
-    std::cin >> a >> b;
-    std::cout << a + b << '\n';
+    // TODO: 在這裡完成本題
+
     return 0;
 }
